@@ -42,15 +42,37 @@ core.register_on_player_receive_fields(function(player, formname, fields)
 
     local lighting = player:get_lighting()
 
-    local intensity = parse_value(fields.bloom_intensity) or lighting.intensity
-    local strength_factor = parse_value(fields.bloom_strength_factor) or lighting.strength_factor
-    local radius = parse_value(fields.bloom_radius) or lighting.strength_factor
+    local intensity = parse_value(fields.bloom_intensity)
+    local strength_factor = parse_value(fields.bloom_strength_factor)
+    local radius = parse_value(fields.bloom_radius)
 
     player:set_lighting({
         bloom = {
             intensity = intensity,
             strength_factor = strength_factor,
             radius = radius,
+        }
+    })
+
+    local meta = player:get_meta()
+    if intensity then
+        meta:set_float("ok_bloomer:intensity", intensity)
+    end
+    if strength_factor then
+        meta:set_float("ok_bloomer:strength_factor", strength_factor)
+    end
+    if radius then
+        meta:set_float("ok_bloomer:radius", radius)
+    end
+end)
+
+core.register_on_joinplayer(function(player)
+    local meta = player:get_meta()
+    player:set_lighting({
+        bloom = {
+            intensity = meta:get_float("ok_bloomer:intensity"),
+            strength_factor = meta:get_float("ok_bloomer:strength_factor"),
+            radius = meta:get_float("ok_bloomer:radius"),
         }
     })
 end)
