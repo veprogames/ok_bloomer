@@ -1,0 +1,35 @@
+# German translations for PACKAGE package.
+# Copyright (C) 2025 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+#  <vepro8673@mailbox.org>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-25 09:04+0200\n"
+"PO-Revision-Date: 2025-09-25 09:09+0200\n"
+"Last-Translator: vepro8673@mailbox.org\n"
+"Language-Team: German <translation-team-de@lists.sourceforge.net>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.6\n"
+
+#: init.lua:15
+msgid "Open the Bloom Configuration Menu"
+msgstr "Das Einstellungsmenü für Glühen öffnen"
+
+#: init.lua:35
+msgid "Intensity"
+msgstr "Intensität"
+
+#: init.lua:37
+msgid "Strength"
+msgstr "Stärke"
+
+#: init.lua:39
+msgid "Radius"
+msgstr "Radius"
