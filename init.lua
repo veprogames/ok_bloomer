@@ -11,7 +11,7 @@ local parse_value = function(raw)
     return number / 1000
 end
 
-core.register_chatcommand("config_bloom", {
+core.register_chatcommand("ok_bloomer", {
     description = S("Open the Bloom Configuration Menu"),
     func = function(name)
         local player = core.get_player_by_name(name)
